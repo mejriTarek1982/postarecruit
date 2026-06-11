@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 80" fill="none">
+  <!-- Wave/swoosh shape in navy blue -->
+  <path d="M10 55 Q40 10 100 25 Q140 35 170 15 Q185 8 195 12 Q185 20 175 22 Q145 30 105 20 Q50 5 15 60 Z" fill="#1B2B7A"/>
+  <!-- Diamond 1 -->
+  <rect x="108" y="14" width="14" height="14" rx="1" fill="#FFD100" transform="rotate(45 115 21)"/>
+  <!-- Diamond 2 -->
+  <rect x="130" y="10" width="14" height="14" rx="1" fill="#FFD100" transform="rotate(45 137 17)"/>
+  <!-- Arabic text -->
+  <text x="110" y="56" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2B7A" text-anchor="middle" direction="rtl">البريد التونسي</text>
+  <!-- French text -->
+  <text x="110" y="72" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" fill="#1B2B7A" text-anchor="middle" letter-spacing="1.5">LA POSTE TUNISIENNE</text>
+</svg>
