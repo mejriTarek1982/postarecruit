@@ -273,6 +273,11 @@ function App() {
               />
             </Routes>
           </main>
+
+          <footer className="text-center text-sm text-gray-500 py-4 border-t bg-white">
+            © 2026 PostaRecruit — Réalisé par Mejri Tarek
+          </footer>
+
           <Toaster />
         </div>
       </Router>
